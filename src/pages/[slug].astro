@@ -1,21 +1,21 @@
 ---
 import {
-	getEmDashEntry,
-	getEmDashCollection,
-	getTermsForEntries,
-	getSeoMeta,
 	decodeSlug,
+	getEmDashCollection,
+	getEmDashEntry,
+	getSeoMeta,
 	getSiteSettings,
+	getTermsForEntries,
 } from "emdash";
 import {
+	CommentForm,
+	Comments,
 	Image,
 	PortableText,
-	Comments,
-	CommentForm,
 	WidgetArea,
 } from "emdash/ui";
-import Base from "../layouts/Base.astro";
 import PostCard from "../components/PostCard.astro";
+import Base from "../layouts/Base.astro";
 import { getReadingTime } from "../utils/reading-time";
 import { resolveBlogSiteIdentity } from "../utils/site-identity";
 
