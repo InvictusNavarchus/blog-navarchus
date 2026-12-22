@@ -11,7 +11,11 @@
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "wrangler deploy",
-    "typecheck": "astro check"
+    "typecheck": "astro check",
+    "format": "biome format --write",
+    "lint": "biome lint",
+    "check": "biome check",
+    "check:fix": "biome check --write"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.1.7",
@@ -26,6 +30,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@biomejs/biome": "2.6.11",
     "@cloudflare/workers-types": "^5.20260731.1",
     "wrangler": "^4.116.0"
   }

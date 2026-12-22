@@ -5,6 +5,9 @@ This is an EmDash site -- a CMS built on Astro with a full admin UI.
 ```bash
 npx emdash dev        # Start dev server (runs migrations, seeds, generates types)
 npx emdash types      # Regenerate TypeScript types from schema
+bun run typecheck     # astro check
+bun run check         # Biome: format, lint and import order
+bun run check:fix     # Apply formatting and safe fixes
 ```
 
 The admin UI is at `http://localhost:4321/_emdash/admin`.
